@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!-- ========================= Navbar Markup Start==================== -->
+        <nav class="navbar navbar-expand-lg">
+          <div class="container">
+            <div class="recipe-logo">
+              <img src="images/contact-logo.svg" alt="contact-logo.svg">
+            </div>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Receptai</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Konkursas</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+    <!-- -------------------------Navbar Markup End----------------------- -->
+    <!-- ========================= Recipe Markup Start==================== -->
+     <section id="recipe-markup">
+         <div class="container">
+            <h2 class="common-title">Recepto įkėlimas</h2>
+            <div class="recipe-box">
+              <form id="recipe-form" action="#" method="post">
+                <div class="row">
+                  <div class="col-lg-8">
+                    <div class="row">
+                      <div class="col-lg-12">
+                        <div class="form-name">
+                          <label for="recipe-name">Recepto pavadinimas</label>
+                          <input type="text" id="recipe-name" name="recipe-name" class="form-control" required>
+                        </div>
+                        <div class="form-name">
+                          <label for="recipe-message">Recepto pavadinimas</label>
+                          <textarea id="recipe-message" placeholder="Parašykite, kodėl verta išbandyti receptą, papildomas pastabas ir pan." name="recipe-title" class="form-control" required></textarea>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="upload-image">
+                      <label for="recipe-image">
+                        <img src="images/camera-icon.svg" alt="camera-icon.svg">
+                        <h4>Įkelti recepto nuotraukas</h4>
+                      </label>
+                      <input type="file" id="recipe-image" name="recipe-image" class="form-control" accept="images/*">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <h3 class="upokoron-name">Ingredientai</h3>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Ingrediento pavadinimas" id="ingredient-1" name="ingredient-1" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Kiekis" id="quantity-1" name="quantity-1" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="select-option">
+                      <div class="menu-selected">
+                        <select>
+                          <option selected disabled>Select an option</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                        </select>
+                      </div>
+                    <div class="cancle-button"><i class="fa-solid fa-xmark"></i></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Ingrediento pavadinimas" id="ingredient-2" name="ingredient-2" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Kiekis" id="quantity-2" name="quantity-2" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="select-option">
+                      <div class="menu-selected">
+                        <select>
+                          <option selected disabled>Select an option</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                        </select>
+                      </div>
+                    <div class="cancle-button"><i class="fa-solid fa-xmark"></i></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Ingrediento pavadinimas" id="ingredient-3" name="ingredient-3" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <input type="text" placeholder="Kiekis" id="quantity-3" name="quantity-3" class="form-control" required>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="select-option">
+                      <div class="menu-selected">
+                        <select>
+                          <option selected disabled>Select an option</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                        </select>
+                      </div>
+                    <div class="cancle-button"><i class="fa-solid fa-xmark"></i></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ingredient">
+                  <div class="ingredient-add"><i class="fa-solid fa-xmark"></i></div>
+                  <p class="ingredient-text">Pridėti naują ingredientą</p>
+                </div>
+                <div class="row mt-3">
+                  <div class="col-lg-6">
+                    <div class="cooking-group">
+                      <label for="cooking-description">Gaminimo aprašymas</label>
+                      <textarea id="cooking-description" placeholder="Čia aprašykite recepto gaminimo eigą. Kiekvieną naują gaminio žingsnį rašykite naujoje eilutėje." name="cooking-description" class="form-control" required></textarea>
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="row">
+                      <div class="col-lg-6">
+                      <div class="serving-group">
+                        <label for="serving-name">Porcijų skaičius</label>
+                        <input type="text" id="serving-name" name="serving-name" class="form-control" required>
+                      </div>
+                    </div>
+                    <div class="col-lg-6">
+                      <div class="preparation-group">
+                        <label for="preparation-time">Gaminimo laikas</label>
+                        <div class="menu-selected">
+                        <select>
+                          <option selected disabled>Select an option</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                          <option>Pasirinkite</option>
+                        </select>
+                      </div>
+                      </div>
+                    </div>
+                      <div class="col-lg-6">
+                        <div class="name-group">
+                          <label for="your-name">Jūsų vardas</label>
+                          <input type="text" id="your-name" name="your-name" class="form-control" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-6">
+                        <div class="email-group">
+                          <label for="your-email">Jūsų el. paštas</label>
+                          <input type="email" id="your-email" name="your-email" class="form-control" required>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-terms">
+                <div class="form__consent">
+                  <input type="checkbox" id="agree-terms-1" class="form__consent-checkbox" required>
+                  <label for="agree-terms-1" class="form__consent-label">
+                    <strong>Patvirtinu</strong>, kad tai yra mano originalus receptas arba, jeigu šis receptas nėra mano sugalvotas (bet mano išbandytas ir nufotografuotas) recepto aprašyme nurodžiau recepto šaltinį. Patvirtinu, kad nuotraukos, kurias keliu prie recepto, yra mano fotografuotos ir iš niekur kitur nepasiskolintos.
+                  </label>
+                </div>
+                <div class="form__consent">
+                  <input type="checkbox" id="agree-terms-2" class="form__consent-checkbox" required>
+                  <label for="agree-terms-2" class="form__consent-label">
+                    Sutinku su <a href="#">privatumo politika</a>.
+                  </label>
+                </div>
+                <div class="form__consent">
+                  <input type="checkbox" id="agree-terms-3" class="form__consent-checkbox" required>
+                  <label for="agree-terms-3" class="form__consent-label">
+                    <strong>Patvirtinu</strong>, kad man yra 14 arba daugiau metų.
+                  </label>
+                </div>
+                </div>
+                <div class="form-submit">
+                  <button class="submit-button" type="submit">Įkelti receptą</button>
+                </div>
+              </form>
+              <div class="recipe-img">
+                <img src="images/recipe-image.svg" alt="recipe-image.svg">
+              </div>
+            </div>
+        </div>
+     </section>
+    <!-- -------------------------Recipe Markup End----------------------- -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
